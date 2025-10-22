@@ -1,0 +1,24 @@
+
+# Python
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+
+# Django
+*.log
+*.pot
+*.mo
+
+# Environments
+.env
+env/
+venv/
+
+# IDEs
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+thumbs.db
